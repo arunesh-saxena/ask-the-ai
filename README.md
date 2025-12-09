@@ -1,2 +1,5 @@
 # ask-the-ai
-this is git hud tutotial for chat gpt openai nextjs
+this is tutorial for chatGPT openai nextjs
+
+```to run dev server
+> npm run dev

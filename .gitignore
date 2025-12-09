@@ -20,6 +20,11 @@
 # production
 /build
 
+# Editor/IDE
+.vscode/
+.idea/
+*.iml
+
 # misc
 .DS_Store
 *.pem
